@@ -1,7 +1,7 @@
 import subprocess
 import os
 import threading
-script_path = ["./log.sh"]
+script_path = None
 _process = None
 _running = False
 
