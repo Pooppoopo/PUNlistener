@@ -30,9 +30,9 @@ env=env
 )
 
 try:
-  for line in iter(_process.stdout.readline, ""): 
-  if not _running:
-    break
+  for line in iter(_process.stdout.readline, ""):
+    if not _running:
+      break
 clean_line= line.strip()
 if clean_line: 
   on_line_recieved(clean_line) 
