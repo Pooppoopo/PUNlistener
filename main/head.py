@@ -5,10 +5,10 @@ import threading
 _process = None
 _running = False
 
-def start_stream(script_path, on_line_recieved): """ runs """
+def start_stream(script_path, on_line_recieved):
   global _process, _running
-if _running: 
-  _running = True
+  if _running:
+    _running = True
 
 def _worker(): 
   global _process
