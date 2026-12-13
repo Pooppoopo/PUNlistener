@@ -1,7 +1,7 @@
 import subprocess
 import os
 import threading
-script_path = "./log.sh"
+script_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "log.sh")
 _process = None
 _running = False
 
