@@ -23,7 +23,7 @@ _process = subprocess.Popen(
 ["system/bin/sh", script_path],
 stdout=subprocess.PIPE,
 stderr=subprocess.PIPE,
-text=TRUE,
+text=True,
 bufsize=1,
 errors="replace",
 env=env
