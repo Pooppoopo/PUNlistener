@@ -33,9 +33,9 @@ try:
   for line in iter(_process.stdout.readline, ""):
     if not _running:
       break
-clean_line= line.strip()
-if clean_line: 
-  on_line_recieved(clean_line) 
+      clean_line= line.strip()
+      if clean_line:
+        on_line_recieved(clean_line)
 finally:
  if _process: 
   _process.terminate()
@@ -48,4 +48,4 @@ global _running, _process
 _running = False
 if _process: 
   _process.terminate()
-_process = None
+  _process = None
