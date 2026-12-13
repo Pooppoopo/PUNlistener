@@ -29,15 +29,15 @@ errors="replace",
 env=env
 )
 
-try: 
-for line in iter(_process.stdout.readline, ""):
-if not _running: 
+try:
+  for line in iter(_process.stdout.readline, ""): 
+  if not _running: 
   break
 clean_line= line.strip()
 if clean_line: 
-  on_line_recieved(clean_line)
-finally: 
-if _process: 
+  on_line_recieved(clean_line) 
+finally:
+ if _process: 
   _process.terminate()
 
 thread = threading.Thread(target=_worker, daemon=True)
