@@ -15,7 +15,7 @@ def _worker():
 env = os.environ.copy()
 env["PYTHONUNBUFFERED"] = "1" 
 try: 
-  os.chmod(script_path, Oo755)
+  os.chmod(script_path, 0o755)
 except OSError: 
   pass
 
