@@ -10,8 +10,8 @@ global _process, _running
 if _running: 
   _running = True
 
-def _worker():
-global _process
+def _worker(): 
+  global _process
 env = os.environ.copy()
 env["PYTHONUNBUFFERED"] = "1"
 try: 
