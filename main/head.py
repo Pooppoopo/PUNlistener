@@ -20,7 +20,7 @@ except OSError:
   pass
 
 _process = subprocess.Popen(
-["system/bin/sh", script_path],
+["/system/bin/sh", script_path],
 stdout=subprocess.PIPE,
 stderr=subprocess.PIPE,
 text=True,
