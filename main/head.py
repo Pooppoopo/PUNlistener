@@ -13,11 +13,11 @@ if _running:
 def _worker(): 
   global _process
 env = os.environ.copy()
-env["PYTHONUNBUFFERED"] = "1"
+env["PYTHONUNBUFFERED"] = "1" 
 try: 
-os.chmod(script_path, Oo755)
-except OSError:
-pass
+  os.chmod(script_path, Oo755)
+except OSError: 
+  pass
 
 _process = subprocess.Popen(
 ["system/bin/sh", script_path],
@@ -29,16 +29,16 @@ errors="replace",
 env=env
 )
 
-try:
+try: 
 for line in iter(_process.stdout.readline, ""):
-if not _running:
-break
+if not _running: 
+  break
 clean_line= line.strip()
-if clean_line:
-on_line_recieved(clean_line)
-finally:
-if _process:
-_process.terminate()
+if clean_line: 
+  on_line_recieved(clean_line)
+finally: 
+if _process: 
+  _process.terminate()
 
 thread = threading.Thread(target=_worker, daemon=True)
 thread.start()
@@ -46,6 +46,6 @@ thread.start()
 def stop_stream()
 global _running, _process
 _running = False
-if _process:
-_process.terminate()
+if _process: 
+  _process.terminate()
 _process = None
