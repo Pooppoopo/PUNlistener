@@ -43,9 +43,9 @@ finally:
 thread = threading.Thread(target=_worker, daemon=True)
 thread.start()
 
-def stop_stream()
-global _running, _process
-_running = False
+def stop_stream():
+  global _running, _process
+  _running = False
 if _process: 
   _process.terminate()
   _process = None
