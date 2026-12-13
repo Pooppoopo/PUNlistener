@@ -6,7 +6,7 @@ _process = None
 _running = False
 
 def start_stream(script_path, on_line_recieved): """ runs """
-global _process, _running 
+  global _process, _running
 if _running: 
   _running = True
 
